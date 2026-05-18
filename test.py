@@ -4,3 +4,5 @@ def hello():
 hello()
 
 hello()
+
+print("Long time no see!")
